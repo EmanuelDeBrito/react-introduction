@@ -1,4 +1,4 @@
-import { Person } from "@/components/person"
+import { Name } from "@/components/name"
 
 const Page = () => {
     return(
@@ -6,7 +6,7 @@ const Page = () => {
             <h1 className="text-4xl font-bold">Olá Mundo</h1>
             <h2 className="text-sm">Criando meu primeiro componente</h2>
 
-            <Person />
+            <Name name="Invencível" />
         </div>
     )
 }
