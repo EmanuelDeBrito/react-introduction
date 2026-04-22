@@ -1,15 +1,14 @@
-export const Square = () => {
-    return(
-        <div className="flex justify-center items-center w-30 h-30 mt-5 bg-orange-500 text-white font-semibold">
-            Quadrado
-        </div>
-    )
-}
+import { Square } from "./square"
+import { Circle } from "./circle"
 
-export const Circle = () => {
+export const Geo = () => {
     return(
-        <div className="flex justify-center items-center w-30 h-30 mt-5 bg-orange-500 text-white font-semibold rounded-full">
-            Círculo
+        <div className="mt-5">
+            <h1 className="text-3xl font-bold">Formas Geométricas</h1>
+            <div className="flex items-center gap-x-8">
+                <Square />
+                <Circle />
+            </div>
         </div>
     )
 }

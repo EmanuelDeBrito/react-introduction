@@ -1,4 +1,4 @@
-import { Square, Circle } from "@/components/geo"
+import { Geo } from "@/components/geo"
 
 const Page = () => {
     return(
@@ -6,8 +6,7 @@ const Page = () => {
             <h1 className="text-4xl font-bold">Olá Mundo</h1>
             <h2 className="text-sm">Criando meu primeiro componente</h2>
 
-            <Square />
-            <Circle />
+            <Geo />
         </div>
     )
 }
