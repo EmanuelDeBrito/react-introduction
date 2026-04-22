@@ -1,4 +1,4 @@
-import { Phrase } from "@/components/phrase"
+import { people } from "@/data/people"
 
 const Page = () => {
     return(
@@ -6,7 +6,13 @@ const Page = () => {
             <h1 className="text-4xl font-bold">Olá Mundo</h1>
             <h2 className="text-sm">Criando meu primeiro componente</h2>
 
-            <Phrase phrase="Frase Qualquer" />
+            {people.length > 0 &&
+                <ul>
+                    {people.map(person => (
+                        <li key={person.id}>{person.name}</li>
+                    ))}
+                </ul>
+            }
         </div>
     )
 }
