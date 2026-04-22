@@ -1,4 +1,4 @@
-import { Card } from "@/components/card"
+import { Phrase } from "@/components/phrase"
 
 const Page = () => {
     return(
@@ -6,9 +6,7 @@ const Page = () => {
             <h1 className="text-4xl font-bold">Olá Mundo</h1>
             <h2 className="text-sm">Criando meu primeiro componente</h2>
 
-            <Card>
-                <h1 className="text-2xl font-bold text-center italic">Children</h1>
-            </Card>
+            <Phrase phrase="Frase Qualquer" />
         </div>
     )
 }
